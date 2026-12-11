@@ -117,8 +117,6 @@ The dashboard covers:
 
 ## Dashboard Preview
 
-![Government Fund Allocation and Utilization Dashboard](Dashboard_Overview.png)
-
 ## Dataset Observations
 
 The dataset contains the following implementation status distribution:
